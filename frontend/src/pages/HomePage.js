@@ -11,6 +11,7 @@ import TrustSection from '../components/TrustSection';
 import PlatformArchitecture from '../components/PlatformArchitecture';
 import AIEmployeesSection from '../components/AIEmployeesSection';
 import CloudCard from '../components/CloudCard';
+import HeroEcosystem from '../components/HeroEcosystem';
 import { 
   MessageSquare, Users, TrendingUp, Briefcase, UserPlus, Code,
   HeartPulse, Building2, Radio, Rocket, GraduationCap, Scale,
@@ -68,62 +69,102 @@ export default function HomePage() {
         <ParticleBackground />
         
         {/* Gradient overlays */}
-        <div className="absolute inset-0 bg-gradient-to-b from-violet-600/10 via-transparent to-background z-[1]" />
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-violet-600/20 rounded-full blur-[128px] z-0" />
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/20 rounded-full blur-[128px] z-0" />
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/50 via-violet-50/30 to-cyan-50/50 dark:from-slate-950 dark:via-violet-950/20 dark:to-slate-950 z-[1]" />
+        <div className="absolute top-1/3 right-1/4 w-[500px] h-[500px] bg-blue-400/10 dark:bg-blue-500/10 rounded-full blur-[100px] z-0" />
+        <div className="absolute bottom-1/3 left-1/4 w-[400px] h-[400px] bg-violet-400/10 dark:bg-violet-500/10 rounded-full blur-[100px] z-0" />
         
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
-          <div className="max-w-4xl">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+            {/* Left Column - Text Content */}
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <p className="text-sm md:text-base font-medium text-violet-400 mb-4 tracking-wider uppercase">
-                Enterprise AI Platform
-              </p>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground leading-tight mb-6">
-                {t('hero.headline')}
+              <h1 className="text-4xl sm:text-5xl lg:text-5xl xl:text-6xl font-bold text-foreground leading-tight mb-6">
+                AI-Powered <span className="gradient-text">Platforms</span><br />
+                to Run, Grow & Automate<br />
+                Your Business
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-8">
-                {t('hero.subheadline')}
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              
+              <div className="flex items-start mb-8">
+                <div className="w-1 h-16 bg-gradient-to-b from-violet-500 to-cyan-500 mr-4 rounded-full" />
+                <p className="text-base md:text-lg text-muted-foreground">
+                  One unified ecosystem for Communication, Automation,<br />
+                  Marketing, Recruiting, Payroll & Software Development.
+                </p>
+              </div>
+              
+              <div className="flex flex-col sm:flex-row gap-4 mb-12">
                 <Button 
                   size="lg" 
                   className="rounded-full bg-violet-600 hover:bg-violet-700 px-8 py-6 text-lg shadow-lg shadow-violet-500/25"
                   asChild
                   data-testid="hero-start-free"
                 >
-                  <Link to="/signup">
-                    {t('hero.cta1')}
+                  <Link to="/platform/overview">
+                    Explore Platform
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Link>
                 </Button>
                 <Button 
                   size="lg" 
                   variant="outline" 
-                  className="rounded-full px-8 py-6 text-lg border-border/50 hover:bg-card"
+                  className="rounded-full px-8 py-6 text-lg border-border hover:bg-card"
                   asChild
                   data-testid="hero-book-demo"
                 >
-                  <Link to="/contact">{t('hero.cta2')}</Link>
+                  <Link to="/contact">Book a Demo</Link>
                 </Button>
               </div>
+              
+              {/* Stats Row */}
+              <div className="grid grid-cols-4 gap-4">
+                {[
+                  { value: '10+', label: 'Years of Innovation' },
+                  { value: '500+', label: 'Companies' },
+                  { value: '20+', label: 'Industries' },
+                  { value: 'AI-First', label: 'Technology' }
+                ].map((stat, idx) => (
+                  <motion.div
+                    key={stat.label}
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.5 + idx * 0.1 }}
+                    className="text-center"
+                  >
+                    <p className="text-xl md:text-2xl font-bold text-foreground">{stat.value}</p>
+                    <p className="text-[10px] md:text-xs text-muted-foreground">{stat.label}</p>
+                  </motion.div>
+                ))}
+              </div>
+            </motion.div>
+            
+            {/* Right Column - Ecosystem Diagram */}
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              className="relative"
+            >
+              <HeroEcosystem />
             </motion.div>
           </div>
         </div>
 
-        {/* Scroll indicator */}
-        <motion.div
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10"
-        >
-          <div className="w-6 h-10 rounded-full border-2 border-muted-foreground/30 flex justify-center pt-2">
-            <div className="w-1 h-2 rounded-full bg-muted-foreground/50" />
+        {/* Trusted By Section */}
+        <div className="absolute bottom-0 left-0 right-0 z-10 bg-background/80 backdrop-blur-sm border-t border-border/50 py-4">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-center justify-center gap-8 md:gap-12 flex-wrap">
+              <span className="text-sm text-muted-foreground font-medium">Trusted by Industry Leaders</span>
+              {['Microsoft', 'Google', 'Oracle', 'Salesforce', 'HubSpot', 'Adobe'].map((brand) => (
+                <span key={brand} className="text-lg font-bold text-muted-foreground/40 hover:text-muted-foreground/60 transition-colors">
+                  {brand}
+                </span>
+              ))}
+            </div>
           </div>
-        </motion.div>
+        </div>
       </section>
 
       {/* Trust Section */}
