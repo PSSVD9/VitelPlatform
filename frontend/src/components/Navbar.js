@@ -129,7 +129,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2" data-testid="logo-link">
-            <img src={LOGO_URL} alt="VitelGlobal" className="h-8 lg:h-10" />
+            <img src={LOGO_URL} alt="VitelGlobal" className="h-10 w-auto min-w-[120px] lg:h-12 lg:min-w-[140px]" />
           </Link>
 
           {/* Desktop Navigation */}

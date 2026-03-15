@@ -54,7 +54,7 @@ export default function Signup() {
           className="w-full max-w-md"
         >
           <Link to="/" className="inline-block mb-8" data-testid="signup-logo">
-            <img src={LOGO_URL} alt="VitelGlobal" className="h-8" />
+            <img src={LOGO_URL} alt="VitelGlobal" className="h-12 w-auto min-w-[140px]" />
           </Link>
 
           <h1 className="text-3xl font-bold text-foreground mb-2">Start your free trial</h1>

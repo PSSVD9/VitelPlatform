@@ -56,7 +56,7 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="col-span-2 md:col-span-3 lg:col-span-1">
             <Link to="/" className="inline-block mb-4" data-testid="footer-logo">
-              <img src={LOGO_URL} alt="VitelGlobal" className="h-8" />
+              <img src={LOGO_URL} alt="VitelGlobal" className="h-10 w-auto min-w-[120px]" />
             </Link>
             <p className="text-slate-400 text-sm mb-4">{t('footer.tagline')}</p>
             <div className="flex space-x-3">
