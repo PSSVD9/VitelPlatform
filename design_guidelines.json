@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "brand_name": "VitelGlobal",
+    "tagline": "The Operating System for Business",
+    "mission": "Build a world-class enterprise platform combining business communications, AI digital employees, and automation.",
+    "persona": "E1: The Anti-AI Designer",
+    "tone": {
+      "voice": "Authoritative, Futuristic, Scalable, Reliable",
+      "keywords": ["Enterprise", "AI Cloud", "Global Connectivity", "Digital Workforce"]
+    }
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Space Grotesk, sans-serif",
+      "usage": "H1, H2, H3, Hero Sections",
+      "weights": ["Bold (700)", "Medium (500)"],
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "usage": "Paragraphs, UI Elements, Data",
+      "weights": ["Regular (400)", "Medium (500)", "SemiBold (600)"]
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Code blocks, API docs, Technical stats"
+    },
+    "instructions": "Import 'Space Grotesk' and 'Manrope' from Google Fonts. Do NOT use Inter for headings."
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Enterprise Navy",
+        "hex": "#0F172A",
+        "tailwind": "slate-900"
+      },
+      "brand_accent": {
+        "name": "AI Violet",
+        "hex": "#7C3AED",
+        "tailwind": "violet-600",
+        "usage": "Primary CTAs, Active States, AI Glows"
+      },
+      "secondary_accent": {
+        "name": "Global Cyan",
+        "hex": "#06B6D4",
+        "tailwind": "cyan-500",
+        "usage": "Network visualizations, Connectivity, Data points"
+      },
+      "background": {
+        "dark": "#020617",
+        "light": "#FFFFFF",
+        "surface_dark": "rgba(15, 23, 42, 0.6)",
+        "surface_light": "rgba(255, 255, 255, 0.8)"
+      },
+      "text": {
+        "dark_mode_main": "#F8FAFC",
+        "dark_mode_muted": "#94A3B8",
+        "light_mode_main": "#0F172A",
+        "light_mode_muted": "#64748B"
+      }
+    },
+    "gradients": {
+      "hero_glow": "bg-gradient-to-r from-violet-600/20 via-cyan-500/20 to-blue-600/20",
+      "text_gradient": "bg-clip-text text-transparent bg-gradient-to-r from-violet-500 to-cyan-500",
+      "glass_surface": "backdrop-blur-xl bg-white/5 border border-white/10"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing_scale": {
+      "section_gap": "py-24 or py-32",
+      "element_gap": "gap-8 or gap-12"
+    },
+    "grid_system": "Bento Grid (Mode A for Marketing, Mode B for Data)",
+    "rules": [
+      "Mobile-first responsive design.",
+      "Use 'subgrid' where possible for alignment.",
+      "Optical alignment: Add padding to center text visually next to icons."
+    ]
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "usage": "Navbars, Cards, Modals",
+      "classes": "backdrop-blur-xl bg-background/70 border-b border-border/40"
+    },
+    "borders": {
+      "tracing_beam": "Animated gradient borders for pricing/feature cards.",
+      "tech_grid": "1px solid border with 10% opacity for grid items."
+    },
+    "shadows": {
+      "ambient": "shadow-[0_8px_32px_rgba(0,0,0,0.12)]",
+      "neon": "shadow-[0_0_20px_rgba(124,58,237,0.3)]"
+    }
+  },
+  "component_rules": {
+    "buttons": {
+      "primary": "rounded-full px-8 py-3 bg-violet-600 hover:bg-violet-700 text-white font-medium transition-all shadow-lg hover:shadow-violet-500/25",
+      "secondary": "rounded-full px-8 py-3 bg-white/10 hover:bg-white/20 text-foreground border border-white/10 backdrop-blur-md"
+    },
+    "cards": {
+      "style": "bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl hover:border-violet-500/50 transition-colors"
+    },
+    "inputs": {
+      "style": "bg-background/50 border-border focus:border-violet-500 focus:ring-violet-500 rounded-md"
+    },
+    "shadcn_customization": {
+      "radius": "0.5rem",
+      "animation": "Use framer-motion for entry, not just CSS"
+    }
+  },
+  "motion": {
+    "libraries": ["framer-motion", "lenis"],
+    "preferences": {
+      "scroll": "Smooth momentum scrolling (Lenis)",
+      "entrance": "Staggered fade-up (y: 20 -> 0, opacity: 0 -> 1)",
+      "hover": "Scale 1.02 or Lift -4px"
+    },
+    "accessibility": "Respect prefers-reduced-motion"
+  },
+  "media": {
+    "image_urls": {
+      "logo": "https://dqm77x662xl91.cloudfront.net/vitelcom-static/assets/images/logo.svg",
+      "hero_background": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop",
+      "server_room": "https://images.unsplash.com/photo-1558494949-ef526b01201b?q=80&w=2600&auto=format&fit=crop",
+      "corporate_team": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2600&auto=format&fit=crop",
+      "ai_network_abstract": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2600&auto=format&fit=crop",
+      "global_connectivity": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop"
+    },
+    "3d_libraries": {
+      "globe": "react-globe.gl (For global reach visualization)",
+      "particles": "tsparticles (For AI neural network background)",
+      "charts": "recharts (For data visualization)"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure WCAG AA compliance.",
+    "testing": "All interactive elements MUST have 'data-testid' attribute.",
+    "focus": "Visible focus ring on all interactive elements (ring-2 ring-violet-500)."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL DEPENDENCIES: framer-motion @studio-freight/lenis lucide-react clsx tailwind-merge recharts react-globe.gl tsparticles @tsparticles/react @tsparticles/slim",
+    "2. THEME SETUP: Implement a ThemeProvider that supports 'light', 'dark', and 'system'. Default to 'dark'.",
+    "3. FONT SETUP: Add 'Space Grotesk' and 'Manrope' via Google Fonts in index.html or CSS.",
+    "4. COMPONENT LIBRARY: Use existing Shadcn components but OVERRIDE styles to match the 'Anti-AI' aesthetic (Glassmorphism, Neon borders).",
+    "5. LAYOUT: Build the 'Bento Grid' component for the Platform Overview section.",
+    "6. NAVIGATION: Create a sticky, glassmorphic header with the VitelGlobal logo and a 'Get Started' CTA.",
+    "7. GLOBAL FOOTER: Massive footer with 5-column layout and a 'Trace Beam' effect on the top border.",
+    "8. PAGES: Implement the Full Sitemap (Homepage, Platform, Solutions, Developers, Company).",
+    "9. TESTING: Add 'data-testid' to every button, input, and link."
+  ],
+  "universal_guidelines": [
+    "DO NOT use gradients for dark colors.",
+    "Avoid generic centered layouts.",
+    "Use layered design with z-index hierarchy.",
+    "Micro-animations are mandatory.",
+    "Use 2-3x more spacing than typical.",
+    "NO AI emoji icons.",
+    "Ensure 'data-testid' is present."
+  ]
+}
